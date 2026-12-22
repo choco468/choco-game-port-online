@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CHOCO — Game Port Online</title>
+<style>
+:root{--bg:#09090d;--panel:#14141b;--line:#292932;--red:#f04438;--muted:#a4a4b2;--white:#f7f7fb}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#4a111c 0,transparent 38%),var(--bg);color:var(--white);font:15px/1.55 Inter,system-ui,Arial}
+a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 22px}
+header{height:76px;border-bottom:1px solid #ffffff12;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:950;letter-spacing:2px;font-size:21px}.brand span{color:var(--red)}nav{display:flex;gap:22px;color:#c6c6cf;font-size:13px}
+.hero{padding:76px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+.eyebrow{color:#ff766d;font-weight:800;letter-spacing:3px;font-size:11px}.hero h1{font-size:clamp(42px,7vw,76px);line-height:.98;letter-spacing:-3px;margin:15px 0}.hero h1 span{color:var(--red)}.hero p{color:var(--muted);max-width:560px}
+.actions{display:flex;gap:12px;margin-top:25px;flex-wrap:wrap}.btn{border:1px solid var(--line);padding:12px 18px;border-radius:10px;font-weight:750;display:inline-block}.primary{background:var(--red);border-color:var(--red);color:white}
+.art{height:310px;border:1px solid #ffffff16;border-radius:22px;background:linear-gradient(145deg,#31101a,#15151d 55%,#08080b);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:0 30px 90px #0008}
+.orb{width:210px;height:210px;border-radius:50%;background:radial-gradient(circle at 32% 25%,#ffb0a8,#e52d3e 24%,#5c1426 62%,#120c13 72%);box-shadow:0 0 80px #f0443855;animation:float 5s ease-in-out infinite}
+.ring{position:absolute;width:280px;height:100px;border:2px solid #ff7b7044;border-radius:50%;transform:rotate(-28deg);animation:spin 12s linear infinite}
+@keyframes float{50%{transform:translateY(-14px) rotate(8deg)}}@keyframes spin{to{transform:rotate(332deg)}}
+.section{padding:35px 0 70px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:20px}.section h2{font-size:29px;margin:0}.muted{color:var(--muted)}input,select{background:#111118;border:1px solid var(--line);border-radius:9px;color:white;padding:11px 13px}
+.tools{display:flex;gap:10px;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.game{background:linear-gradient(150deg,#191921,#101016);border:1px solid var(--line);border-radius:15px;overflow:hidden;min-width:0}
+.cover{height:155px;background:linear-gradient(135deg,#3a121d,#171720 65%,#09090d);display:grid;place-items:center;color:#ffffff30;font-size:34px;font-weight:950;letter-spacing:3px;background-size:cover;background-position:center}
+.body{padding:16px}.tag{font-size:10px;color:#ff8c83;letter-spacing:1.5px;font-weight:850;text-transform:uppercase}.body h3{margin:7px 0;font-size:19px}.body p{color:var(--muted);font-size:13px;min-height:40px}.download{display:inline-block;margin-top:8px;background:#24242e;padding:9px 13px;border-radius:8px;font-size:12px;font-weight:800}
+.empty{border:1px dashed #383842;border-radius:14px;padding:28px;color:var(--muted);grid-column:1/-1;text-align:center}
+footer{border-top:1px solid #ffffff12;padding:25px 0;color:var(--muted);font-size:12px}
+@media(max-width:760px){nav{gap:12px;font-size:11px}.hero{grid-template-columns:1fr;padding-top:48px}.art{height:210px}.grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="wrap"><a class="brand" href="./">CHOCO<span>.</span></a><nav><a href="#library">THƯ VIỆN</a><a href="#about">GIỚI THIỆU</a><a href="https://t.me/gtaviosfree" target="_blank">CỘNG ĐỒNG ↗</a></nav></header>
+<main class="wrap">
+<section class="hero"><div><div class="eyebrow">GAME PORT • MODS • COMMUNITY</div><h1>PLAY BEYOND<br><span>LIMITS.</span></h1><p>Kho game port và nội dung dành cho cộng đồng. Khám phá game, hướng dẫn cài đặt và các bản mod được cập nhật tại CHOCO.</p><div class="actions"><a class="btn primary" href="#library">KHÁM PHÁ THƯ VIỆN</a><a class="btn" href="https://t.me/gtaviosfree" target="_blank">THAM GIA CỘNG ĐỒNG</a></div></div><div class="art"><div class="ring"></div><div class="orb"></div></div></section>
+<section class="section" id="library"><div class="section-head"><div><div class="eyebrow">DISCOVER</div><h2>Game Library</h2><div class="muted">Các tựa game và bản port mới nhất.</div></div><div class="tools"><input id="search" placeholder="Tìm game..." aria-label="Tìm game"><select id="category"><option value="">Tất cả thể loại</option></select></div></div><div class="grid" id="games"><div class="empty">Đang tải thư viện game…</div></div></section>
+<section class="section" id="about"><div class="eyebrow">ABOUT CHOCO</div><h2>Game port, made accessible.</h2><p class="muted">Theo dõi cộng đồng để xem cập nhật, hướng dẫn và nội dung mới.</p></section>
+</main><footer><div class="wrap">© <span id="year"></span> CHOCO — Game Port Online <span style="float:right"><a href="admin.html">Admin</a></span></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL='https://jkubuvmadvbnaztzaitk.supabase.co';
+const SUPABASE_KEY='sb_publishable_9WTJ89tgg0nWCNnVAHmCqQ_dYEUtWWX';
+const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+const grid=document.getElementById('games'),search=document.getElementById('search'),category=document.getElementById('category');
+let rows=[];
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function render(){let q=search.value.toLowerCase(),cat=category.value;let data=rows.filter(g=>(!cat||g.category===cat)&&(`${g.title} ${g.description} ${g.category}`.toLowerCase().includes(q)));grid.innerHTML=data.length?data.map(g=>`<article class="game"><div class="cover" style="${g.cover_url?'background-image:linear-gradient(#0003,#0007),url('+encodeURI(g.cover_url)+')':''}">${g.cover_url?'':esc(g.title.slice(0,18).toUpperCase())}</div><div class="body"><div class="tag">${esc(g.category||'Game Port')} · ${esc(g.status||'Available')}</div><h3>${esc(g.title)}</h3><p>${esc(g.description||'Thông tin đang được cập nhật.')}</p>${g.download_url?`<a class="download" href="${esc(g.download_url)}" target="_blank" rel="noopener">TẢI GAME ↗</a>`:''}</div></article>`).join(''):'<div class="empty">Chưa có game phù hợp. Nội dung sẽ được cập nhật sớm.</div>';}
+async function load(){const {data,error}=await db.from('games').select('*').order('created_at',{ascending:false});if(error){grid.innerHTML='<div class="empty">Chưa tải được dữ liệu. Vui lòng thử lại sau.</div>';return;}rows=data||[];let cats=[...new Set(rows.map(x=>x.category).filter(Boolean))];category.innerHTML='<option value="">Tất cả thể loại</option>'+cats.map(c=>`<option>${esc(c)}</option>`).join('');render();}
+search.addEventListener('input',render);category.addEventListener('change',render);document.getElementById('year').textContent=new Date().getFullYear();load();
+</script></body></html>
